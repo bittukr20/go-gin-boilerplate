@@ -1,0 +1,3 @@
+#!/bin/sh
+# Enabled by: make hooks. Blocks a push when formatting, vet or the unit tests fail.
+make check

@@ -1,0 +1,1 @@
+DELETE FROM "user" WHERE id = 'a0000001-0000-0000-0000-000000000001' OR full_name LIKE 'e2e-user-%';

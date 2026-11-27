@@ -1,0 +1,23 @@
+run:
+  timeout: 5m
+
+linters:
+  disable-all: true
+  enable:
+    - errcheck
+    - govet
+    - staticcheck
+    - unused
+    - ineffassign
+    - gofmt
+    - goimports
+    - misspell
+
+issues:
+  exclude-rules:
+    # c.Error(err) only records the error for the error middleware, its return value is not needed
+    - linters: [errcheck]
+      source: "c\\.Error\\("
+    # Tests ignore the error of helpers such as ReadAll or Unmarshal on purpose
+    - path: _test\.go
+      linters: [errcheck]

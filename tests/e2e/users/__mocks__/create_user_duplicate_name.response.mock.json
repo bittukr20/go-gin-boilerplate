@@ -1,0 +1,9 @@
+{
+  "errors": [
+    {
+      "code": "UNIQUE_KEY_VIOLATION",
+      "message": "A user with this full_name already exists",
+      "property": "full_name"
+    }
+  ]
+}

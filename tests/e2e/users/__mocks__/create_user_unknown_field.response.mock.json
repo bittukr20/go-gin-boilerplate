@@ -1,0 +1,9 @@
+{
+  "errors": [
+    {
+      "code": "REQUEST_VALIDATION_ERROR",
+      "message": "nickname is not allowed",
+      "property": "nickname"
+    }
+  ]
+}
