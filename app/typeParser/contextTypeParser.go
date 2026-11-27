@@ -1,8 +1,9 @@
 package typeParser
 
 import (
-	commonentities "github.com/bittukr20/go-gin-boilerplate/app/entities"
 	"net/http"
+
+	commonentities "github.com/bittukr20/go-gin-boilerplate/app/entities"
 
 	"github.com/gin-gonic/gin"
 )

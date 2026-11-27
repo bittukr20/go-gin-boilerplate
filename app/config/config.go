@@ -26,16 +26,14 @@ type ServerConfig struct {
 
 var config ServerConfig
 
-// LoadConfig -- Loads the config data from YAML file based on env
+// LoadConfig reads the environment variables into the config. A .env file is optional:
+// in production the variables come from the environment, so a missing file is not an error.
 func LoadConfig() {
-	// Load environment variables from the .env file
-	godotenv.Load()
+	_ = godotenv.Load()
 
-	perr := env.Parse(&config) // 👈 Parse environment variables into `Config`
-	if perr != nil {
-		log.Fatalf("unable to parse ennvironment variables: %e", perr)
+	if err := env.Parse(&config); err != nil {
+		log.Fatalf("unable to parse environment variables: %v", err)
 	}
-
 }
 
 // GetConfig -- Send the entire configuration data

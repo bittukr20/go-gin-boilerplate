@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+
 	server "github.com/bittukr20/go-gin-boilerplate/app"
 	"github.com/bittukr20/go-gin-boilerplate/app/config"
 	"github.com/bittukr20/go-gin-boilerplate/app/db"

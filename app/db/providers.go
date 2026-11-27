@@ -2,8 +2,9 @@ package db
 
 import (
 	"fmt"
-	"github.com/bittukr20/go-gin-boilerplate/app/logger"
 	"time"
+
+	"github.com/bittukr20/go-gin-boilerplate/app/logger"
 
 	"github.com/samber/lo"
 	"gorm.io/driver/postgres"

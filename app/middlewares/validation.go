@@ -1,8 +1,9 @@
 package appmiddlewares
 
 import (
-	"github.com/bittukr20/go-gin-boilerplate/app/errorhandler"
 	"reflect"
+
+	"github.com/bittukr20/go-gin-boilerplate/app/errorhandler"
 
 	"github.com/gin-gonic/gin"
 )
